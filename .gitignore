@@ -1,0 +1,11 @@
+# Heavy binary/generated data stored locally & on Google Drive
+epub/
+jsonl/
+db/
+*.sqlite
+*.sqlite3
+*.epub
+*.zip
+__pycache__/
+*.pyc
+.DS_Store
